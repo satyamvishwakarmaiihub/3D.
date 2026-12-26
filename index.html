@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crumb & Co. — Freshly Crafted. Beautifully Delivered. | Bakery & Grocery</title>
+    <meta
+      name="description"
+      content="Discover freshly baked cakes, pastries, breads, cold drinks, cooking oils and everyday grocery essentials — premium 3D shopping experience with fast home delivery."
+    />
+    <meta property="og:title" content="Crumb & Co. — Bakery & Grocery, in 3D" />
+    <meta
+      property="og:description"
+      content="Freshly crafted cakes and everyday essentials, beautifully delivered. Explore products in interactive 3D."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#2b170c" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232b170c'/%3E%3Cpath d='M14 44h36v6H14z' fill='%23e8a34c'/%3E%3Cpath d='M18 34h28v10H18z' fill='%23fff3e2'/%3E%3Cpath d='M22 24h20v10H22z' fill='%23e8752a'/%3E%3Ccircle cx='32' cy='19' r='4' fill='%23c0392b'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Crumb & Co.",
+        "description": "Premium bakery and grocery store.",
+        "email": "satyamvishwakarmaiihub.in@gmail.com",
+        "servesCuisine": ["Bakery", "Grocery"],
+        "priceRange": "₹₹"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#shop">Skip to products</a>
+
+    <!-- ============ NAVBAR ============ -->
+    <header id="navbar" class="navbar">
+      <div class="nav-inner">
+        <a href="#home" class="brand" aria-label="Crumb and Co home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="34" height="34">
+              <circle cx="32" cy="32" r="30" fill="#2b170c" />
+              <path d="M14 44h36v6H14z" fill="#e8a34c" />
+              <path d="M18 34h28v10H18z" fill="#fff3e2" />
+              <path d="M22 24h20v10H22z" fill="#e8752a" />
+              <circle cx="32" cy="19" r="4" fill="#e0392b" />
+              <rect x="30.6" y="8" width="2.8" height="8" rx="1.4" fill="#f4c95d" />
+            </svg>
+          </span>
+          <span class="brand-text">Crumb<em>&amp;</em>Co.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#home" class="nav-link is-active">Home</a>
+          <a href="#shop" class="nav-link">Shop</a>
+          <a href="#showcase" class="nav-link">Bakery</a>
+          <a href="#shop" class="nav-link" data-nav-filter="grocery">Grocery</a>
+          <a href="#categories" class="nav-link">Categories</a>
+          <a href="#about" class="nav-link">About Us</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button id="searchToggle" class="icon-btn" aria-label="Search products">
+            <i data-lucide="search"></i>
+          </button>
+          <button id="accountBtn" class="icon-btn" aria-label="Your account">
+            <i data-lucide="circle-user-round"></i>
+            <span id="accountInitial" class="account-initial" hidden></span>
+          </button>
+          <button id="cartBtn" class="icon-btn cart-btn" aria-label="Open cart">
+            <i data-lucide="shopping-basket"></i>
+            <span id="cartCount" class="cart-count">0</span>
+          </button>
+          <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="mobile-menu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#showcase">Bakery Showcase</a>
+        <a href="#categories">Categories</a>
+        <a href="#benefits">Why Fresh</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div id="searchBar" class="search-bar">
+        <form id="searchForm" class="search-form" role="search">
+          <i data-lucide="search"></i>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search cakes, oils, drinks, snacks…"
+            aria-label="Search products"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section id="home" class="hero">
+        <div class="hero-glow glow-a" aria-hidden="true"></div>
+        <div class="hero-glow glow-b" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow hero-anim"><span class="eyebrow-line"></span>Premium Bakery &amp; Grocery · Est. with love</p>
+            <h1 class="hero-title hero-anim">
+              Freshly Crafted.<br />
+              <em>Beautifully</em> Delivered.
+            </h1>
+            <p class="hero-sub hero-anim">
+              Discover delicious bakery treats, everyday essentials, and premium products — all in one
+              delightful shopping experience.
+            </p>
+            <div class="hero-ctas hero-anim">
+              <a href="#shop" class="btn btn-order">
+                <span>Explore Products</span>
+                <i data-lucide="arrow-right" class="btn-arrow"></i>
+              </a>
+              <button id="heroOrderBtn" class="btn btn-ghost" type="button">
+                <span>Order Now</span>
+                <i data-lucide="cake" class="btn-arrow"></i>
+              </button>
+            </div>
+            <ul class="hero-stats hero-anim">
+              <li><strong>27</strong><span>Curated products</span></li>
+              <li><strong>4.9<i data-lucide="star" class="stat-star"></i></strong><span>Customer rating</span></li>
+              <li><strong>45 min</strong><span>Fresh delivery*</span></li>
+            </ul>
+            <p class="hero-hint hero-anim">
+              <i data-lucide="rotate-3d"></i>
+              Drag the cake to spin it — tap it to light the candles
+            </p>
+          </div>
+
+          <div class="hero-stage" id="heroStage">
+            <canvas id="heroCanvas" aria-label="Interactive 3D chocolate cake surrounded by floating bakery treats"></canvas>
+            <div class="hero-badge badge-top">
+              <i data-lucide="flame"></i>
+              <div><strong>Baked this morning</strong><span>Chocolate Truffle · 500g</span></div>
+            </div>
+            <div class="hero-badge badge-bottom">
+              <i data-lucide="truck"></i>
+              <div><strong>Free delivery</strong><span>On orders over ₹499</span></div>
+            </div>
+            <button id="candleBtn" class="candle-toggle" type="button" aria-pressed="false">
+              <i data-lucide="sparkles"></i> Light the candles
+            </button>
+          </div>
+        </div>
+        <a href="#categories" class="scroll-cue" aria-label="Scroll to categories">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- ============ MARQUEE ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+
+      <!-- ============ CATEGORIES ============ -->
+      <section id="categories" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Browse by craving</p>
+            <h2>Shop by <em>Category</em></h2>
+            <p class="section-sub">From celebration cakes to everyday essentials — tap a category to filter the shelf instantly.</p>
+          </div>
+          <div id="categoryGrid" class="category-grid" role="list"></div>
+        </div>
+      </section>
+
+      <!-- ============ 3D SHOWCASE ============ -->
+      <section id="showcase" class="section showcase-section">
+        <div class="container">
+          <div class="section-head light reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Interactive 3D showroom</p>
+            <h2>Turn it. Zoom it. <em>Taste it with your eyes.</em></h2>
+            <p class="section-sub">Every product is modelled in real 3D. Drag to rotate a full 360°, scroll to zoom, and pick your favourite.</p>
+          </div>
+
+          <div class="showcase-shell reveal">
+            <div class="showcase-stage">
+              <canvas id="showcaseCanvas" aria-label="Interactive 3D product viewer"></canvas>
+              <div class="showcase-controls-hint">
+                <span><i data-lucide="move-3d"></i> Drag to rotate</span>
+                <span><i data-lucide="zoom-in"></i> Scroll to zoom</span>
+              </div>
+              <div id="showcaseLoader" class="showcase-loader" aria-live="polite">
+                <span class="spinner"></span> Crafting your product…
+              </div>
+            </div>
+
+            <aside class="showcase-panel">
+              <div id="productChips" class="product-chips" role="tablist" aria-label="Choose a product to view in 3D"></div>
+              <div class="showcase-info" id="showcaseInfo" aria-live="polite"><!-- filled by JS --></div>
+              <div class="showcase-buy">
+                <div class="qty-control" aria-label="Quantity selector">
+                  <button id="showcaseQtyMinus" type="button" aria-label="Decrease quantity"><i data-lucide="minus"></i></button>
+                  <span id="showcaseQtyValue">1</span>
+                  <button id="showcaseQtyPlus" type="button" aria-label="Increase quantity"><i data-lucide="plus"></i></button>
+                </div>
+                <button id="showcaseAdd" class="btn btn-primary" type="button">
+                  <i data-lucide="shopping-basket"></i> Add to Cart
+                </button>
+              </div>
+              <button id="showcaseOrder" class="btn btn-order btn-block" type="button">
+                <span>Order Now</span>
+                <i data-lucide="arrow-right" class="btn-arrow"></i>
+              </button>
+              <p class="showcase-note"><i data-lucide="shield-check"></i> Pay on delivery · Easy replacement on damaged items</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SHOP ============ -->
+      <section id="shop" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>The shelf</p>
+            <h2>Today&rsquo;s <em>Fresh Picks</em></h2>
+            <p class="section-sub">Real products, honest prices in ₹, and stock that updates as you shop. Short on something? We&rsquo;ll restock tomorrow morning.</p>
+          </div>
+
+          <div class="shop-toolbar reveal">
+            <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter products by category"></div>
+            <label class="sort-wrap">
+              <span class="sr-only">Sort products</span>
+              <select id="sortSelect" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+                <option value="name">Name A–Z</option>
+              </select>
+              <i data-lucide="chevron-down"></i>
+            </label>
+          </div>
+
+          <p id="resultMeta" class="result-meta" aria-live="polite"></p>
+          <div id="productGrid" class="product-grid"></div>
+          <div id="emptyShop" class="empty-state" hidden>
+            <i data-lucide="search-x"></i>
+            <h3>Nothing matched that craving</h3>
+            <p>Try a different search or category.</p>
+            <button id="resetFilters" class="btn btn-primary" type="button">See everything</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ BENEFITS STORY ============ -->
+      <section id="benefits" class="section benefits-section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Why Crumb &amp; Co.</p>
+            <h2>Made fresh. <em>Chosen with care.</em></h2>
+            <p class="section-sub">Explore what makes each shelf special — tap a story to see it unfold.</p>
+          </div>
+
+          <div class="benefits-shell reveal">
+            <div class="benefit-tabs" role="tablist" aria-label="Product benefit stories">
+              <button class="benefit-tab is-active" data-benefit="cakes" role="tab" aria-selected="true">
+                <i data-lucide="cake"></i><span>Cakes</span>
+              </button>
+              <button class="benefit-tab" data-benefit="bakery" role="tab" aria-selected="false">
+                <i data-lucide="croissant"></i><span>Bakery</span>
+              </button>
+              <button class="benefit-tab" data-benefit="oils" role="tab" aria-selected="false">
+                <i data-lucide="droplets"></i><span>Cooking Oils</span>
+              </button>
+              <button class="benefit-tab" data-benefit="drinks" role="tab" aria-selected="false">
+                <i data-lucide="cup-soda"></i><span>Cold Drinks</span>
+              </button>
+              <button class="benefit-tab" data-benefit="dairy" role="tab" aria-selected="false">
+                <i data-lucide="milk"></i><span>Dairy</span>
+              </button>
+            </div>
+            <div class="benefit-panel" id="benefitPanel" aria-live="polite"><!-- JS --></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section about-section">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Our story</p>
+            <h2>Bringing Freshness and Delight to <em>Every Moment.</em></h2>
+            <p>
+              We bring together delicious bakery creations, everyday grocery essentials, and a premium
+              shopping experience designed around quality, convenience, and great taste.
+            </p>
+            <ul class="about-points">
+              <li><i data-lucide="wheat"></i><div><strong>Baked at dawn</strong><span>Small batches, real ingredients, no freezer shortcuts.</span></div></li>
+              <li><i data-lucide="package-check"></i><div><strong>Packed with care</strong><span>Sealed, labelled and quality-checked before every dispatch.</span></div></li>
+              <li><i data-lucide="bike"></i><div><strong>At your door, fast</strong><span>Same-day delivery across the neighbourhood on fresh orders.</span></div></li>
+            </ul>
+            <a href="#showcase" class="btn btn-primary">See the 3D showroom<i data-lucide="arrow-right" class="btn-arrow"></i></a>
+          </div>
+          <div class="about-visual reveal" role="img" aria-label="A celebration cake, cupcake and croissant arranged like a bakery window display">
+            <div class="about-card card-main" id="aboutCardMain"></div>
+            <div class="about-card card-small-a" id="aboutCardA"></div>
+            <div class="about-card card-small-b" id="aboutCardB"></div>
+            <div class="about-stamp">
+              <strong>100%</strong><span>Fresh promise</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Happy neighbours</p>
+            <h2>Word on the <em>street</em></h2>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial reveal">
+              <div class="stars" aria-label="Rated 5 out of 5"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <blockquote>“The Black Forest cake arrived looking exactly like the 3D preview. My daughter&rsquo;s birthday was saved.”</blockquote>
+              <figcaption><strong>Priya Sharma</strong><span>Bareilly</span></figcaption>
+            </figure>
+            <figure class="testimonial reveal">
+              <div class="stars" aria-label="Rated 5 out of 5"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <blockquote>“Groceries and fresh croissants in one order. The mustard oil and cookies are now monthly staples.”</blockquote>
+              <figcaption><strong>Rahul Verma</strong><span>Regular since 2024</span></figcaption>
+            </figure>
+            <figure class="testimonial reveal">
+              <div class="stars" aria-label="Rated 4.9 out of 5"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+              <blockquote>“Beautiful packaging, fair prices, and the order reached us in under an hour. This is how grocery should feel.”</blockquote>
+              <figcaption><strong>Anjali Gupta</strong><span>Izatnagar</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <div class="section-head light reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span>We reply fast</p>
+            <h2>Say hello, <em>hungry friend.</em></h2>
+            <p class="section-sub">
+              Questions about an order, a bulk cake booking, or a missing grocery item? Write to us at
+              <a class="contact-email-link" href="mailto:satyamvishwakarmaiihub.in@gmail.com">satyamvishwakarmaiihub.in@gmail.com</a>
+              or use the form — we usually respond within a few hours.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <div class="contact-cards">
+              <a class="contact-card" href="mailto:satyamvishwakarmaiihub.in@gmail.com">
+                <span class="contact-icon"><i data-lucide="mail"></i></span>
+                <div><strong>Email us</strong><span>satyamvishwakarmaiihub.in@gmail.com</span></div>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+              <div class="contact-card">
+                <span class="contact-icon"><i data-lucide="clock"></i></span>
+                <div><strong>Open hours</strong><span>Mon–Sun · 7:00 AM – 10:00 PM</span></div>
+              </div>
+              <div class="contact-card">
+                <span class="contact-icon"><i data-lucide="map-pin"></i></span>
+                <div><strong>Visit the bakery</strong><span>Crumb &amp; Co., Bareilly, Uttar Pradesh</span></div>
+              </div>
+              <div class="contact-card">
+                <span class="contact-icon"><i data-lucide="truck"></i></span>
+                <div><strong>Delivery areas</strong><span>Bareilly city &amp; nearby neighbourhoods</span></div>
+              </div>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <h3>Send a message</h3>
+              <div class="form-row">
+                <label>
+                  <span>Your name *</span>
+                  <input id="contactName" type="text" placeholder="e.g. Aarav Singh" autocomplete="name" />
+                  <small class="field-error"></small>
+                </label>
+                <label>
+                  <span>Phone number</span>
+                  <input id="contactPhone" type="tel" placeholder="98XXXXXXXX" autocomplete="tel" inputmode="tel" />
+                  <small class="field-error"></small>
+                </label>
+              </div>
+              <label>
+                <span>Email address *</span>
+                <input id="contactEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+                <small class="field-error"></small>
+              </label>
+              <label>
+                <span>Subject *</span>
+                <input id="contactSubject" type="text" placeholder="Order help, bulk booking…" />
+                <small class="field-error"></small>
+              </label>
+              <label>
+                <span>Message *</span>
+                <textarea id="contactMessage" rows="4" placeholder="Tell us how we can help…"></textarea>
+                <small class="field-error"></small>
+              </label>
+              <button id="contactSubmit" class="btn btn-order" type="submit">
+                <span class="btn-label">Send Message</span>
+                <i data-lucide="send" class="btn-arrow"></i>
+              </button>
+              <p id="contactStatus" class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#home" class="brand brand-footer">
+            <span class="brand-text">Crumb<em>&amp;</em>Co.</span>
+          </a>
+          <p>Fresh bakery treats and everyday grocery essentials, crafted with care and delivered beautifully.</p>
+          <p class="footer-note">*Delivery time depends on distance and order size. Prices include all taxes unless stated.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h4>Explore</h4>
+          <a href="#shop">Shop all</a>
+          <a href="#showcase">3D Showroom</a>
+          <a href="#categories">Categories</a>
+          <a href="#about">About Us</a>
+        </nav>
+        <nav aria-label="Help">
+          <h4>Help</h4>
+          <a href="#contact">Contact Us</a>
+          <a href="mailto:satyamvishwakarmaiihub.in@gmail.com">satyamvishwakarmaiihub.in@gmail.com</a>
+          <a href="#benefits">Freshness promise</a>
+          <a href="#shop" id="footerOrder">Place an order</a>
+        </nav>
+        <div>
+          <h4>Goodies, monthly</h4>
+          <p>New bakes, seasonal offers and member prices. No spam — just crumbs of joy.</p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" id="newsletterEmail" placeholder="Your email" aria-label="Email for newsletter" />
+            <button class="btn btn-primary btn-sm" type="submit">Join</button>
+          </form>
+          <p id="newsletterStatus" class="form-status" role="status"></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Crumb &amp; Co. All rights reserved.</span>
+        <span>Made fresh in India · Prices in ₹ INR</span>
+      </div>
+    </footer>
+
+    <!-- ============ CART DRAWER ============ -->
+    <div id="drawerScrim" class="scrim" hidden></div>
+    <aside id="cartDrawer" class="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="drawer-head">
+        <h3><i data-lucide="shopping-basket"></i> Your basket <span id="drawerCount" class="drawer-count">0</span></h3>
+        <button id="closeCart" class="icon-btn" aria-label="Close cart"><i data-lucide="x"></i></button>
+      </div>
+      <div class="free-ship">
+        <p id="freeShipText">Add ₹499 for free delivery</p>
+        <div class="ship-bar"><span id="shipBarFill"></span></div>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartEmpty" class="cart-empty">
+        <i data-lucide="shopping-basket"></i>
+        <h4>Your basket is empty</h4>
+        <p>Fresh cake is one tap away.</p>
+        <button id="emptyCartShop" class="btn btn-primary" type="button">Browse products</button>
+      </div>
+      <div id="cartFooter" class="drawer-foot">
+        <div class="total-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+        <div class="total-row"><span>Delivery</span><strong id="cartDelivery">—</strong></div>
+        <div class="total-row grand"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+        <button id="checkoutBtn" class="btn btn-order btn-block" type="button">
+          <span>Order Now — Checkout</span>
+          <i data-lucide="arrow-right" class="btn-arrow"></i>
+        </button>
+        <p class="drawer-note">Pay on delivery via cash or UPI. No advance payment needed.</p>
+      </div>
+    </aside>
+
+    <!-- ============ CHECKOUT MODAL ============ -->
+    <div id="checkoutModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="modal-backdrop" data-close-checkout></div>
+      <div class="modal-card checkout-card">
+        <button class="icon-btn modal-close" data-close-checkout aria-label="Close checkout"><i data-lucide="x"></i></button>
+
+        <form id="checkoutForm" novalidate>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Almost there</p>
+          <h3 id="checkoutTitle">Place your order</h3>
+
+          <div id="checkoutItems" class="checkout-items"></div>
+          <div class="checkout-totals">
+            <div class="total-row"><span>Subtotal</span><strong id="coSubtotal">₹0</strong></div>
+            <div class="total-row"><span>Delivery</span><strong id="coDelivery">₹0</strong></div>
+            <div class="total-row grand"><span>Total payable on delivery</span><strong id="coTotal">₹0</strong></div>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>Full name *</span>
+              <input id="coName" type="text" autocomplete="name" placeholder="Your name" />
+              <small class="field-error"></small>
+            </label>
+            <label>
+              <span>Phone number *</span>
+              <input id="coPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile" />
+              <small class="field-error"></small>
+            </label>
+          </div>
+          <label>
+            <span>Delivery address *</span>
+            <textarea id="coAddress" rows="2" placeholder="House no., street, landmark"></textarea>
+            <small class="field-error"></small>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>PIN code *</span>
+              <input id="coPin" type="text" inputmode="numeric" placeholder="243001" maxlength="6" />
+              <small class="field-error"></small>
+            </label>
+            <label>
+              <span>Delivery slot</span>
+              <select id="coSlot">
+                <option>As soon as possible</option>
+                <option>Today · Evening (5–8 PM)</option>
+                <option>Tomorrow · Morning (8–11 AM)</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="pay-methods">
+            <legend>Payment on delivery</legend>
+            <label class="pay-option"><input type="radio" name="pay" value="Cash on delivery" checked /> <span><i data-lucide="banknote"></i> Cash on delivery</span></label>
+            <label class="pay-option"><input type="radio" name="pay" value="UPI on delivery" /> <span><i data-lucide="smartphone"></i> UPI on delivery</span></label>
+          </fieldset>
+
+          <button id="placeOrderBtn" class="btn btn-order btn-block" type="submit">
+            <span class="btn-label">Place Order</span>
+            <i data-lucide="arrow-right" class="btn-arrow"></i>
+          </button>
+          <p class="checkout-note">
+            This demo storefront does not collect payment online. Your order is recorded on this device and
+            confirmed by our team — nothing is charged now.
+          </p>
+        </form>
+
+        <div id="orderSuccess" class="order-success" hidden>
+          <span class="success-icon"><i data-lucide="party-popper"></i></span>
+          <h3>Order placed — thank you!</h3>
+          <p id="successText"></p>
+          <div id="successSummary" class="success-summary"></div>
+          <p class="success-note">
+            Our team will call <strong id="successPhone"></strong> shortly to confirm. You can also reach us anytime at
+            <a href="mailto:satyamvishwakarmaiihub.in@gmail.com">satyamvishwakarmaiihub.in@gmail.com</a>.
+          </p>
+          <button id="successContinue" class="btn btn-primary" type="button">Continue shopping</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ACCOUNT MODAL ============ -->
+    <div id="accountModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <div class="modal-backdrop" data-close-account></div>
+      <div class="modal-card account-card">
+        <button class="icon-btn modal-close" data-close-account aria-label="Close account"><i data-lucide="x"></i></button>
+        <form id="accountForm" novalidate>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Member corner</p>
+          <h3 id="accountTitle">Welcome to Crumb &amp; Co.</h3>
+          <p class="modal-sub">Add your name for faster checkout. Stored only on this device.</p>
+          <label>
+            <span>Your name</span>
+            <input id="accountName" type="text" autocomplete="name" placeholder="e.g. Aarav Singh" />
+            <small class="field-error"></small>
+          </label>
+          <label>
+            <span>Email address</span>
+            <input id="accountEmail" type="email" autocomplete="email" placeholder="you@example.com" />
+            <small class="field-error"></small>
+          </label>
+          <button class="btn btn-primary btn-block" type="submit">Save &amp; continue</button>
+          <button id="accountLogout" class="btn btn-ghost btn-block" type="button" hidden>Sign out on this device</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
